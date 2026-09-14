@@ -16,6 +16,9 @@ heightmap_*_example.json
 __pycache__/
 *.pyc
 
+logs/
+temp/
+
 # machine-specific paths
 settings.bat
 
