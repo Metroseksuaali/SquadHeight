@@ -23,6 +23,7 @@ return {
     Mutaha      = { min_x=-935, max_x=1820, min_y=-1140, max_y=1615 },
     Narva       = { min_x=-1390, max_x=1410, min_y=-1402, max_y=1398 },
     Narva_f     = { min_x=-1390, max_x=1410, min_y=-1402, max_y=1398 },
+    OskilRiver  = { min_x=-1700, max_x=1700, min_y=-1800, max_y=1600 },
     Pacific     = { min_x=-2016, max_x=2016, min_y=-2016, max_y=2016 },
     Sanxian     = { min_x=-2300, max_x=2300, min_y=-2050, max_y=2550 },
     Skorpo      = { min_x=-3611, max_x=3238, min_y=-3293, max_y=3576 },

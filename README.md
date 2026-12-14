@@ -207,7 +207,8 @@ the Mod SDK (verified on Squad Editor Public Testing v10.5):
 * **Classic maps** are under `/Game/Maps/...` as expected.
 * **Newer and reworked maps ship as game-feature plugins** with their own
   content roots: the Al Basrah rework is `/Al_Basrah/Maps/...`, plus
-  `/Harju/Maps/...`, `/BlackCoast/Maps/...` and `/SanxianIslands/Maps/...`.
+  `/Harju/Maps/...`, `/BlackCoast/Maps/...`, `/SanxianIslands/Maps/...` and
+  `/OskilRiver/Maps/...`.
   You can see these mount at editor startup
   (`Mounting Project plugin Al_Basrah` in the log).
 
