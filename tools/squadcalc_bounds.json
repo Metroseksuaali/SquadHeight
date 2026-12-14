@@ -9,6 +9,7 @@
     "agreement within 14 m). Narva_f is flooded Narva (same bounds)."
   ],
   "AlBasrah":    { "min_x": -2000, "max_x": 2000, "min_y": -2000, "max_y": 2000 },
+  "AlBasrah_Legacy": { "min_x": -1520, "max_x": 1520, "min_y": -1520, "max_y": 1520 },
   "Anvil":       { "min_x": -2040, "max_x": 1020, "min_y": -2040, "max_y": 1020 },
   "Belaya":      { "min_x": -1954, "max_x": 1950, "min_y": -2080, "max_y": 1825 },
   "BlackCoast":  { "min_x": -2299, "max_x": 2299, "min_y": -2127, "max_y": 2472 },
@@ -29,6 +30,7 @@
   "Mutaha":      { "min_x": -935,  "max_x": 1820, "min_y": -1140, "max_y": 1615 },
   "Narva":       { "min_x": -1390, "max_x": 1410, "min_y": -1402, "max_y": 1398 },
   "Narva_f":     { "min_x": -1390, "max_x": 1410, "min_y": -1402, "max_y": 1398 },
+  "OskilRiver":  { "min_x": -1700, "max_x": 1700, "min_y": -1800, "max_y": 1600 },
   "Pacific":     { "min_x": -2016, "max_x": 2016, "min_y": -2016, "max_y": 2016 },
   "Sanxian":     { "min_x": -2300, "max_x": 2300, "min_y": -2050, "max_y": 2550 },
   "Skorpo":      { "min_x": -3611, "max_x": 3238, "min_y": -3293, "max_y": 3576 },

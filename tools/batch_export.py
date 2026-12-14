@@ -106,6 +106,7 @@ _SUBLEVEL_SKIP = (
     "refrence", "reference",  # designer POI marker levels (OWI typo included)
     "backupmeshes",  # Sanxian 060_BackupMeshes/*_BM: unused art copies
     "sanxian_islands_geo",  # stale whole-map snapshot, not streamed by the game
+    "/worldpartition/", # new "WP" /WorldPartition/ folder
 )
 
 # Some maps keep their ocean (BP_Ocean from SQWater) in a weather layer

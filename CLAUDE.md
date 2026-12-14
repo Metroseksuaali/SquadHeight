@@ -113,8 +113,12 @@ what a working session needs that the README doesn't.
 6. Hole filling: bounded frontier walk for seam cracks, min-fill for large
    empty regions (a full Python set of 11M holes once OOM'd the editor).
 7. Newer/reworked maps live in game-feature plugin roots (`/Al_Basrah/`,
-   `/Harju/`, `/BlackCoast/`, `/SanxianIslands/`), not `/Game/Maps`;
-   `/Game/Maps/BASRAH_CITY` is a pre-rework leftover — never export it.
+   `/Harju/`, `/BlackCoast/`, `/SanxianIslands/`, `/OskilRiver/`), not
+   `/Game/Maps`;
+   `/Game/Maps/BASRAH_CITY` is the pre-rework map — never export it as
+   `AlBasrah`; it is exported separately as `AlBasrah_Legacy` (SquadCalc
+   `albasrah_legacy`, level `.../Al_Basrah_City/Al_basrah_CITY`, config
+   `tools/maps_config_albasrah_legacy.json`).
 8. This UE build has no `GameplayStatics.break_hit_result`; hit parsing
    auto-detects a strategy (this SDK: `to_tuple()`).
 9. **Commandlet scans silently miss collision on un-finalized meshes**:

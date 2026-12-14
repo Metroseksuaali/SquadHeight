@@ -18,7 +18,7 @@ Place this folder so the final layout is:
           maps.lua
           json.lua
 
-Enable it in the UE4SS mod list:
+Enable it in the UE4SS mod list (`\Mods\mods.txt`):
 
     SquadHeightRuntime : 1
 

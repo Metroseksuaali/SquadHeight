@@ -78,6 +78,7 @@ NAME_HINTS = {
     "Mestia": ["mestia"],
     "Mutaha": ["mutaha"],
     "Narva": ["narva"],
+    "OskilRiver": ["oskil"],
     "Pacific": ["pacific"],
     "Sanxian": ["sanxian"],
     "Skorpo": ["skorpo"],
@@ -97,6 +98,7 @@ PREFERRED_ROOTS = {
     "Harju": "/Harju/",
     "BlackCoast": "/BlackCoast/",
     "Sanxian": "/SanxianIslands/",
+    "OskilRiver": "/OskilRiver/",
 }
 
 # Candidate paths containing any of these are gameplay/lighting/dev variants,

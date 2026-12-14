@@ -7,7 +7,7 @@ namespace SquadHeight
 {
 namespace
 {
-constexpr std::array<MapDef, 60> Maps{{
+constexpr std::array<MapDef, 61> Maps{{
     // Bounds are {min_x, max_x, min_y, max_y} in meters (UE world XY).
     //
     // Vanilla Squad maps: canonical SquadCalc minimap bounds, identical to
@@ -33,6 +33,7 @@ constexpr std::array<MapDef, 60> Maps{{
     {"Mutaha", {-935, 1820, -1140, 1615}},
     {"Narva", {-1390, 1410, -1402, 1398}},
     {"Narva_f", {-1390, 1410, -1402, 1398}},
+    {"OskilRiver", {-1700, 1700, -1800, 1600}},
     {"Pacific", {-2016, 2016, -2016, 2016}},
     {"Sanxian", {-2300, 2300, -2050, 2550}},
     {"Skorpo", {-3611, 3238, -3293, 3576}},
